@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nisarg Bhuwad - Professional Yoga Instructor & Nutrition Adviser</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(255, 193, 7, 0.8), rgba(255, 152, 0, 0.7)), 
+                        url('https://images.stockcake.com/public/0/4/4/044fc228-630d-423d-9c93-9a15ab627fb2_large/sunrise-yoga-serenity-stockcake.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .secondary-bg {
+            background: linear-gradient(135deg, rgba(103, 58, 183, 0.1), rgba(63, 81, 181, 0.1)), 
+                        url('https://images.stockcake.com/public/8/3/9/839dce86-94d9-4375-95db-0a7db38796f4_large/sunrise-meditation-moment-stockcake.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-shadow {
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .card-shadow:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+        }
+        
+        .profile-img {
+            border: 5px solid #fff;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            background: white;
+            padding: 20px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 152, 0, 0.4);
+        }
+        
+        .service-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        .yoga-logo {
+            width: 80px;
+            height: 80px;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+        }
+        
+        .yoga-logo-small {
+            width: 48px;
+            height: 48px;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+            body {
+                margin: 0;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center relative">
+        <div class="container mx-auto px-6 pb-12 text-center text-white">
+            <div class="mb-8">
+                <img src="https://page.gensparksite.com/v1/base64_upload/cd1d1fede994c69d8c33a5defbf7650c" 
+                     alt="Nisarg Bhuwad - Yoga Logo" 
+                     class="w-48 h-48 rounded-full mx-auto profile-img object-contain">
+            </div>
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Nisarg Bhuwad</h1>
+            <h2 class="text-2xl md:text-3xl font-light mb-6">Professional Yoga Instructor & Nutrition Adviser</h2>
+            <p class="text-xl md:text-2xl font-light mb-8 max-w-3xl mx-auto">Transform your mind, body, and soul through ancient wisdom and modern nutrition science</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#services" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-semibold inline-block">
+                    <i class="fas fa-om mr-2"></i>Explore Services
+                </a>
+                <a href="#contact" class="bg-white text-gray-800 px-8 py-4 rounded-full text-lg font-semibold inline-block hover:bg-gray-100 transition duration-300">
+                    <i class="fas fa-phone mr-2"></i>Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-6">About Me</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-orange-400 to-red-500 mx-auto"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">My Journey in Wellness</h3>
+                        <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                            With years of dedicated practice and teaching, I've discovered the profound connection between physical movement, mental clarity, and nutritional balance. My approach combines traditional yoga wisdom with evidence-based nutrition science to create holistic wellness experiences.
+                        </p>
+                        <p class="text-gray-600 text-lg leading-relaxed">
+                            I believe that true wellness comes from understanding your body's unique needs and creating sustainable practices that nourish both body and soul. Every session is tailored to meet you exactly where you are in your wellness journey.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="card-shadow bg-gradient-to-br from-orange-50 to-red-50 p-6 rounded-xl">
+                                <div class="mb-4">
+                                    <img src="https://page.gensparksite.com/v1/base64_upload/cd1d1fede994c69d8c33a5defbf7650c" 
+                                         alt="Yoga Logo" 
+                                         class="yoga-logo-small mx-auto">
+                                </div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Mindful Practice</h4>
+                                <p class="text-gray-600 text-sm">Connecting breath, movement, and awareness</p>
+                            </div>
+                            <div class="card-shadow bg-gradient-to-br from-green-50 to-blue-50 p-6 rounded-xl">
+                                <i class="fas fa-leaf text-3xl text-green-500 mb-4"></i>
+                                <h4 class="font-semibold text-gray-800 mb-2">Natural Nutrition</h4>
+                                <p class="text-gray-600 text-sm">Fueling your body with wholesome foods</p>
+                            </div>
+                            <div class="card-shadow bg-gradient-to-br from-purple-50 to-pink-50 p-6 rounded-xl">
+                                <i class="fas fa-heart text-3xl text-purple-500 mb-4"></i>
+                                <h4 class="font-semibold text-gray-800 mb-2">Holistic Approach</h4>
+                                <p class="text-gray-600 text-sm">Balancing physical, mental, and emotional health</p>
+                            </div>
+                            <div class="card-shadow bg-gradient-to-br from-yellow-50 to-orange-50 p-6 rounded-xl">
+                                <i class="fas fa-sun text-3xl text-yellow-500 mb-4"></i>
+                                <h4 class="font-semibold text-gray-800 mb-2">Personal Growth</h4>
+                                <p class="text-gray-600 text-sm">Supporting your transformation journey</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="secondary-bg py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Services</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-orange-400 to-red-500 mx-auto"></div>
+                <p class="text-white text-xl mt-6 max-w-2xl mx-auto">Comprehensive wellness solutions tailored to your unique needs and goals</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Yoga Instruction -->
+                <div class="service-card card-shadow rounded-xl p-8 text-center">
+                    <div class="mb-6">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/cd1d1fede994c69d8c33a5defbf7650c" 
+                             alt="Yoga Logo" 
+                             class="yoga-logo mx-auto">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Yoga Instruction</h3>
+                    <p class="text-gray-600 mb-6">Personalized yoga sessions for all levels, from beginner to advanced practitioners</p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Hatha & Vinyasa Yoga</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Private & Group Sessions</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Meditation & Breathing</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Flexibility & Strength</li>
+                    </ul>
+                </div>
+
+                <!-- Nutrition Counseling -->
+                <div class="service-card card-shadow rounded-xl p-8 text-center">
+                    <div class="mb-6">
+                        <i class="fas fa-apple-alt text-6xl text-green-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Nutrition Counseling</h3>
+                    <p class="text-gray-600 mb-6">Evidence-based nutrition guidance for optimal health and wellness</p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Personalized Meal Plans</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Dietary Assessment</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Weight Management</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Lifestyle Integration</li>
+                    </ul>
+                </div>
+
+                <!-- Wellness Workshops -->
+                <div class="service-card card-shadow rounded-xl p-8 text-center">
+                    <div class="mb-6">
+                        <i class="fas fa-users text-6xl text-purple-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Wellness Workshops</h3>
+                    <p class="text-gray-600 mb-6">Educational workshops combining yoga philosophy with practical nutrition</p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Mindful Eating</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Stress Management</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Corporate Wellness</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Community Events</li>
+                    </ul>
+                </div>
+
+                <!-- Online Sessions -->
+                <div class="service-card card-shadow rounded-xl p-8 text-center">
+                    <div class="mb-6">
+                        <i class="fas fa-laptop text-6xl text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Online Sessions</h3>
+                    <p class="text-gray-600 mb-6">Virtual yoga classes and nutrition consultations from anywhere</p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Live Virtual Classes</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>One-on-One Consultations</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Flexible Scheduling</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Global Accessibility</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-6">Get In Touch</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-orange-400 to-red-500 mx-auto"></div>
+                <p class="text-gray-600 text-xl mt-6 max-w-2xl mx-auto">Ready to start your wellness journey? Let's connect and create a personalized plan for you</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="card-shadow bg-gradient-to-br from-orange-50 to-red-50 rounded-xl p-8 text-center">
+                        <a href="tel:+919152195161" class="block">
+                            <i class="fas fa-phone text-4xl text-orange-500 mb-4"></i>
+                            <h3 class="font-semibold text-gray-800 mb-2">Phone</h3>
+                            <p class="text-gray-600">+91 9152195161</p>
+                        </a>
+                    </div>
+                    
+                    <div class="card-shadow bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-8 text-center">
+                        <a href="mailto:nisargbhuwad@gmail.com" class="block">
+                            <i class="fas fa-envelope text-4xl text-blue-500 mb-4"></i>
+                            <h3 class="font-semibold text-gray-800 mb-2">Email</h3>
+                            <p class="text-gray-600">nisargbhuwad@gmail.com</p>
+                        </a>
+                    </div>
+                    
+                    <div class="card-shadow bg-gradient-to-br from-pink-50 to-purple-50 rounded-xl p-8 text-center">
+                        <a href="https://www.instagram.com/nisargbhuwad/" target="_blank" class="block">
+                            <i class="fab fa-instagram text-4xl text-pink-500 mb-4"></i>
+                            <h3 class="font-semibold text-gray-800 mb-2">Instagram</h3>
+                            <p class="text-gray-600">@nisargbhuwad</p>
+                        </a>
+                    </div>
+                    
+                    <div class="card-shadow bg-gradient-to-br from-green-50 to-teal-50 rounded-xl p-8 text-center">
+                        <a href="https://www.linkedin.com/in/nisarg-bhuwad-090b45334/" target="_blank" class="block">
+                            <i class="fab fa-linkedin text-4xl text-green-600 mb-4"></i>
+                            <h3 class="font-semibold text-gray-800 mb-2">LinkedIn</h3>
+                            <p class="text-gray-600">Connect Professionally</p>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <p class="text-gray-600 text-lg mb-6">Ready to transform your wellness journey?</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="tel:+919152195161" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-semibold inline-block">
+                            <i class="fas fa-phone mr-2"></i>Call Now
+                        </a>
+                        <a href="mailto:nisargbhuwad@gmail.com" class="bg-gray-800 text-white px-8 py-4 rounded-full text-lg font-semibold inline-block hover:bg-gray-700 transition duration-300">
+                            <i class="fas fa-envelope mr-2"></i>Send Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-8">
+                <h3 class="text-2xl font-bold mb-4">Nisarg Bhuwad</h3>
+                <p class="text-gray-300 max-w-2xl mx-auto">Dedicated to helping you achieve balance, strength, and wellness through the ancient practice of yoga and the science of nutrition.</p>
+            </div>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="tel:+919152195161" class="text-gray-300 hover:text-white transition duration-300">
+                    <i class="fas fa-phone text-2xl"></i>
+                </a>
+                <a href="mailto:nisargbhuwad@gmail.com" class="text-gray-300 hover:text-white transition duration-300">
+                    <i class="fas fa-envelope text-2xl"></i>
+                </a>
+                <a href="https://www.instagram.com/nisargbhuwad/" target="_blank" class="text-gray-300 hover:text-white transition duration-300">
+                    <i class="fab fa-instagram text-2xl"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/nisarg-bhuwad-090b45334/" target="_blank" class="text-gray-300 hover:text-white transition duration-300">
+                    <i class="fab fa-linkedin text-2xl"></i>
+                </a>
+            </div>
+            <div class="border-t border-gray-700 pt-8">
+                <p class="text-gray-400">&copy; 2024 Nisarg Bhuwad. All rights reserved. | Professional Yoga Instructor & Nutrition Adviser</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
